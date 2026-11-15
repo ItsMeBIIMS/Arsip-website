@@ -1,0 +1,46 @@
+// Definisikan warna biru gelap
+$dark-blue: #003366;
+$white: #ffffff; // Tetap putih untuk teks
+
+// Sidebar
+.sidebar {
+    background: linear-gradient(to right, $dark-blue, darken($dark-blue, 10%)); // Ganti warna dengan biru gelap
+    width: $sidebar-collapsed-width;
+    min-height: 100vh;
+    transition: width 0.3s;
+
+    .nav-item {
+        // Bagian lainnya tetap sama...
+
+        .nav-link {
+            // Bagian lainnya tetap sama...
+            color: $white; // Mengatur warna teks menjadi putih
+            // Ganti hover dan active color jika perlu
+            &:hover {
+                background-color: darken($dark-blue, 10%); // Warna latar belakang saat hover
+            }
+
+            &.active {
+                background-color: $dark-blue; // Warna latar belakang saat aktif
+                color: $white; // Warna teks saat aktif
+            }
+
+            // Lanjutkan dengan bagian lain dari kode Anda...
+        }
+
+        // Tambahkan perubahan pada bagian collapsible dan lainnya jika perlu
+    }
+
+    // Ganti sidebar-heading dan lainnya jika perlu
+    .sidebar-heading {
+        color: lighten($dark-blue, 30%); // Atau warna lain yang kontras
+    }
+
+    // Ganti sidebar-toggler
+    #sidebarToggle {
+        background-color: lighten($dark-blue, 20%);
+        color: $white; // Mengatur warna ikon toggler
+    }
+
+    // Tambahkan perubahan yang relevan di bagian lainnya
+}

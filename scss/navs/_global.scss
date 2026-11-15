@@ -1,0 +1,82 @@
+// Variabel Warna
+$background-color: #343a40;
+$text-color: #ffffff;
+$hover-background-color: #495057;
+$hover-text-color: #17a2b8;
+$badge-background-color: #dc3545;
+$profile-border-color: #ffffff;
+$profile-border-hover-color: #17a2b8;
+
+// Global styles for both custom sidebar and topbar components
+.sidebar,
+.topbar {
+  background-color: $background-color;
+  color: $text-color;
+
+  .nav-item {
+    // Customize Dropdown Arrows for Navbar
+    &.dropdown {
+      .dropdown-toggle {
+        transition: all 0.3s ease; // Transisi halus
+
+        &::after {
+          width: 1rem;
+          text-align: center;
+          float: right;
+          vertical-align: 0;
+          border: 0;
+          font-weight: 900;
+          content: '\f105';
+          font-family: 'Font Awesome 5 Free';
+          color: $text-color; // Warna panah dropdown
+          transition: transform 0.3s ease, color 0.3s ease;
+        }
+      }
+
+      &.show {
+        .dropdown-toggle::after {
+          content: '\f107';
+          transform: rotate(180deg); // Rotasi panah saat dropdown terbuka
+          color: $hover-text-color; // Warna berubah saat dropdown terbuka
+        }
+      }
+    }
+
+    // Counter for nav links and nav link image sizing
+    .nav-link {
+      position: relative;
+      padding: 0.75rem 1rem; // Sesuaikan padding
+      border-radius: 0.375rem; // Rounding pada link
+      transition: background-color 0.3s ease, color 0.3s ease; // Transisi pada hover
+
+      &:hover {
+        background-color: $hover-background-color; // Warna saat di-hover
+        color: $hover-text-color; // Warna teks berubah saat hover
+      }
+
+      .badge-counter {
+        position: absolute;
+        transform: scale(0.7);
+        transform-origin: top right;
+        right: 0.25rem;
+        margin-top: -0.25rem;
+        background-color: $badge-background-color; // Warna background badge
+        color: $text-color; // Warna teks badge
+        border-radius: 50%; // Buat badge menjadi lingkaran
+        padding: 0.25rem 0.5rem;
+      }
+
+      .img-profile {
+        height: 2rem;
+        width: 2rem;
+        border-radius: 50%; // Buat gambar profil bulat
+        border: 2px solid $profile-border-color; // Tambahkan border putih di sekitar gambar
+        transition: border-color 0.3s ease; // Transisi pada border gambar
+
+        &:hover {
+          border-color: $profile-border-hover-color; // Warna border berubah saat hover
+        }
+      }
+    }
+  }
+}
