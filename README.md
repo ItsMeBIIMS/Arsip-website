@@ -33,8 +33,3 @@ Aplikasi web manajemen arsip digital berbasis **PHP Native** dan **MySQL** untuk
 - **Database:** MySQL / MariaDB (`db_arsipku`)
 - **Frontend & UI Template:** HTML5, CSS3/SCSS, JavaScript, Bootstrap 4 (**SB Admin 2**), Font Awesome
 - **Tabel & Interaktivitas:** jQuery, DataTables (pencarian instan, paginasi, dan pengurutan tabel)
-
----
-   ```bash
-   git clone [https://github.com/ItsMeBIIMS/Arsip-website.git](https://github.com/ItsMeBIIMS/Arsip-website.git)
-   cd Arsip-website
